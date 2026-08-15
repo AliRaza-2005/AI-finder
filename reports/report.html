@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Free Media Research Report</title>
+    <style>
+        :root {
+            --bg-primary: #0f172a;
+            --bg-card: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent: #6366f1;
+            --accent-hover: #4f46e5;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --border: #334155;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(135deg, #818cf8 0%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .meta {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.6rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 0.5rem;
+        }
+        .badge-free { background-color: rgba(16, 185, 129, 0.2); color: #34d399; border: 1px solid #10b981; }
+        .badge-tier { background-color: rgba(99, 102, 241, 0.2); color: #a5b4fc; border: 1px solid #6366f1; }
+        .badge-trial { background-color: rgba(245, 158, 11, 0.2); color: #fbbf24; border: 1px solid #f59e0b; }
+        .badge-watermark { background-color: rgba(239, 68, 68, 0.2); color: #fca5a5; border: 1px solid #ef4444; }
+        
+        .section-title {
+            font-size: 1.5rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-left: 4px solid var(--accent);
+            padding-left: 0.75rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent);
+        }
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+        .tool-name {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #fff;
+        }
+        .tool-score {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #818cf8;
+            background: rgba(99, 102, 241, 0.15);
+            padding: 0.2rem 0.6rem;
+            border-radius: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+        th {
+            background-color: #0f172a;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+        .evidence-box {
+            background: rgba(0,0,0,0.3);
+            border-left: 3px solid var(--accent);
+            padding: 0.75rem;
+            font-size: 0.85rem;
+            margin-top: 0.75rem;
+            border-radius: 4px;
+            color: #cbd5e1;
+        }
+        a { color: #818cf8; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Free Media Generator Report</h1>
+            <div class="meta">
+                Query: <strong>"CLI Flag Search"</strong> |
+                Generated: 2026-08-15 17:25:19 |
+                Total Verified Tools: 13
+            </div>
+        </header>
+
+        <div class="section-title">🏆 Key Recommendations</div>
+        <div class="grid">
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">🏆 Best Overall</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">💰 Best Completely Free</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">🎨 Best Image Quality</span>
+                    <span class="tool-score">95.5/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank">Stable Diffusion XL (AUTOMATIC1111 / ComfyUI)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">100% free and open source. Runs locally on Windows/Linux with Nvidia/AMD GPU or Apple Silicon.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">🎬 Best Video Quality</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">♾️ Best Unlimited Option</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">🚫 Best Without Watermark</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">💳 Best Without Credit Card</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">💻 Best Local/Offline</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">⚡ Best Fast Generation</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="tool-name">🔓 Best Open Source</span>
+                    <span class="tool-score">100.0/100</span>
+                </div>
+                <h3 style="margin:0 0 0.5rem 0;"><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></h3>
+                <p style="color: var(--text-secondary); font-size:0.9rem; margin-bottom:0.8rem;">State-of-the-art open source video model competing with commercial platforms.</p>
+                <div>
+                    <span class="badge badge-tier">Completely Free</span>
+                    <span class="badge badge-free">Card: No</span>
+                    <span class='badge badge-free'>No Watermark</span>
+                </div>
+            </div>
+
+        <div class="section-title">🖼️ Free Image Generators Comparison</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Free Status</th>
+                    <th>Free Credits / Limits</th>
+                    <th>Watermark</th>
+                    <th>No Card</th>
+                    <th>Local</th>
+                    <th>Verified</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td><strong><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank">Stable Diffusion XL (AUTOMATIC1111 / ComfyUI)</a></strong><br><small style="color:#94a3b8">Local Software</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">95.5/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://huggingface.co/black-forest-labs/FLUX.1-schnell" target="_blank">Flux.1 (Schnell / Dev)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face / ComfyUI</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">93.6/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://leonardo.ai" target="_blank">Leonardo.Ai</a></strong><br><small style="color:#94a3b8">Web Application</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>150 Tokens daily (approx 30-75 images/day)</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">80.0/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://www.seaart.ai" target="_blank">SeaArt AI</a></strong><br><small style="color:#94a3b8">Web & Mobile App</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>150 Stamina daily (~70 free images/day)</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">80.0/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://ideogram.ai" target="_blank">Ideogram AI</a></strong><br><small style="color:#94a3b8">Web Service</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>10 Slow credits daily (~20 images/day)</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">76.4/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://designer.microsoft.com/image-creator" target="_blank">Microsoft Designer (Bing Image Creator)</a></strong><br><small style="color:#94a3b8">Web Service</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>15 Boosts per day (unlimited slower generations afterwards)</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">69.1/100</strong></td>
+                </tr>
+</tbody></table>
+        <div class="section-title">🎬 Free Video Generators Comparison</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Free Status</th>
+                    <th>Free Credits / Limits</th>
+                    <th>Watermark</th>
+                    <th>No Card</th>
+                    <th>Local</th>
+                    <th>Verified</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td><strong><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">100.0/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://github.com/THUDM/CogVideo" target="_blank">CogVideoX (Open Source Video AI)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face / ComfyUI</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">90.0/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://hailuoai.video" target="_blank">Hailuo AI (MiniMax Video)</a></strong><br><small style="color:#94a3b8">Web Application</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>Daily free credits (~3-5 videos/day)</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">72.3/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://klingai.com" target="_blank">Kling AI</a></strong><br><small style="color:#94a3b8">Web Application</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>66 Free daily credits (~6 videos per day)</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">70.5/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://pika.art" target="_blank">Pika Labs (Pika 2.0)</a></strong><br><small style="color:#94a3b8">Web Application / Discord</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>150 Initial credits + monthly refresh</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">66.4/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://lumalabs.ai/dream-machine" target="_blank">Luma Dream Machine</a></strong><br><small style="color:#94a3b8">Web Application</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Free Tier</span></td>
+                    <td>30 Free generations per month</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">62.7/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://runwayml.com" target="_blank">Runway (Gen-2 / Gen-3 Alpha)</a></strong><br><small style="color:#94a3b8">Web Application</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Free Trial</span></td>
+                    <td>125 One-time credits (~25 seconds of video)</td>
+                    <td>⚠️ Yes</td>
+                    <td>✓ Yes</td>
+                    <td>☁️ Web</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">56.4/100</strong></td>
+                </tr>
+</tbody></table>
+        <div class="section-title">💻 Local & Open Source AI Comparison</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tool Name</th>
+                    <th>Category</th>
+                    <th>Free Status</th>
+                    <th>Free Credits / Limits</th>
+                    <th>Watermark</th>
+                    <th>No Card</th>
+                    <th>Local</th>
+                    <th>Verified</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td><strong><a href="https://github.com/Tencent/HunyuanVideo" target="_blank">HunyuanVideo (Tencent Open Source)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">100.0/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://github.com/AUTOMATIC1111/stable-diffusion-webui" target="_blank">Stable Diffusion XL (AUTOMATIC1111 / ComfyUI)</a></strong><br><small style="color:#94a3b8">Local Software</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">95.5/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://huggingface.co/black-forest-labs/FLUX.1-schnell" target="_blank">Flux.1 (Schnell / Dev)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face / ComfyUI</small></td>
+                    <td>Image</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">93.6/100</strong></td>
+                </tr>
+
+                <tr>
+                    <td><strong><a href="https://github.com/THUDM/CogVideo" target="_blank">CogVideoX (Open Source Video AI)</a></strong><br><small style="color:#94a3b8">Local / Hugging Face / ComfyUI</small></td>
+                    <td>Video</td>
+                    <td><span class="badge badge-tier">Completely Free</span></td>
+                    <td>Unlimited local generation</td>
+                    <td>✓ No</td>
+                    <td>✓ Yes</td>
+                    <td>💻 Local</td>
+                    <td><small>2026-08-15</small></td>
+                    <td><strong style="color:#818cf8">90.0/100</strong></td>
+                </tr>
+</tbody></table>
+    </div>
+</body>
+</html>
